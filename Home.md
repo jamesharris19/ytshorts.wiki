@@ -1,2 +1,1 @@
-Welcome to the ytshorts wiki!
 Our [Youtube Shorts Downloader](https://ytshortsdown.com/en/) is a free and fast online tool that allows you to download YouTube Shorts videos in HD formats. Users can easily YouTube Shorts Download in MP4 and MP3 formats. Here you can get high-quality MP3 audio files up to 320kbps and high-quality MP4 videos directly from YouTube Shorts.
